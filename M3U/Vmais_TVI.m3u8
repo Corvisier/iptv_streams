@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:BANDWIDTH=2131488,FRAME-RATE=25,RESOLUTION=1280x720,CODECS="avc1.64001f,mp4a.40.2"
-https://video-auth8.iol.pt/live_vmais/live_vmais/edge_servers/vmais-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA0OjU5OjE1IEFNJmhhc2hfdmFsdWU9RlBMNlVTeFZVL0F1K0JQaVBieUFWZz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTljOWEzYjFlLWY1NzItNDQzNi04ZmI1LWVhMmFmZjU3ZjUyOQ==
+https://video-auth8.iol.pt/live_vmais/live_vmais/edge_servers/vmais-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA4OjM2OjU5IFBNJmhhc2hfdmFsdWU9NnVUOGFnV0ppMXA5amNlNlRwS3cvQT09JnZhbGlkbWludXRlcz0xNDQwJmlkPWM0YWRiYTY0LTE2N2UtNDgyZC04OTBmLWMyNWM0OThlNTNkNw==
