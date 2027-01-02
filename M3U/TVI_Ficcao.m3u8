@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:BANDWIDTH=2309018,FRAME-RATE=25,RESOLUTION=1280x720,CODECS="avc1.64001f,mp4a.40.2"
-https://video-auth8.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MS8xLzIwMjcgNzoyMzo0OSBQTSZoYXNoX3ZhbHVlPUMxbnJ1R2VpVjR1Z0hVM3M5V3AwMVE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD04YzY2NjRkZS01NmNlLTQwZTQtYTY1Ny0zMWFmZmZlMTA3OTE=
+https://video-auth8.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MS8yLzIwMjcgMTI6NTg6NDAgQU0maGFzaF92YWx1ZT1ZOXdtN1dxaGJxYVo0TjUvVnMvempRPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MWQ2MTkwNGMtYjc4OS00NmRiLWFiMDMtZmU5MDhiOWZhYmYy
